@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="style.css">
+  <title>Компоненты JS</title>
+</head>
+<body>
+
+  <!-- 3. Таймер обратного отсчёта -->
+  <div class="component" id="countdown">
+    <h2>3. Таймер обратного отсчёта</h2>
+    <label>
+      Время (сек):
+    </label>
+    <div class="timer-display" id="cd-display">00:10</div>
+    <button id="cd-start">Старт</button>
+    <button id="cd-pause">Пауза</button>
+    <button id="cd-reset">Сброс</button>
+  </div>
+
+  <!-- 5. Аккордеон -->
+  <div class="component" id="accordion">
+    <h2>5. Аккордеон</h2>
+    <div class="accordion-item">
+      <div class="accordion-header">Заголовок 1</div>
+      <div class="accordion-content">
+        <div class="accordion-content-inner">
+          Содержимое блока 1.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">Заголовок 2</div>
+      <div class="accordion-content">
+        <div class="accordion-content-inner">
+          Содержимое блока 2.
+        </div>
+      </div>
+    </div>
+    <div class="accordion-item">
+      <div class="accordion-header">Заголовок 3</div>
+      <div class="accordion-content">
+        <div class="accordion-content-inner">
+          Содержимое блока 3.
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Модальное окно -->
+  <div class="component" id="modal-example">
+    <h2>6. Модальное окно</h2>
+    <button id="open-modal">Открыть модальное окно</button>
+
+    <div class="modal-backdrop" id="modal-backdrop">
+      <div class="modal" role="dialog" aria-modal="true">
+        <button class="modal-close" id="modal-close" aria-label="Закрыть">&times;</button>
+        <h3>Заголовок модального окна</h3>
+        <p>Простое модальное окно без сторонних библиотек.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 8. Вкладки -->
+  <div class="component" id="tabs-example">
+    <h2>8. Вкладки (Tabs)</h2>
+    <div class="tabs" role="tablist">
+      <button class="tab-button active" data-tab="tab1" role="tab">Вкладка 1</button>
+      <button class="tab-button" data-tab="tab2" role="tab">Вкладка 2</button>
+      <button class="tab-button" data-tab="tab3" role="tab">Вкладка 3</button>
+    </div>
+    <div class="tab-panel active" id="tab1" role="tabpanel">
+      Содержимое вкладки 1.
+    </div>
+    <div class="tab-panel" id="tab2" role="tabpanel">
+      Содержимое вкладки 2.
+    </div>
+    <div class="tab-panel" id="tab3" role="tabpanel">
+      Содержимое вкладки 3.
+    </div>
+  </div>
+
+  <!-- 12. Toast уведомление -->
+  <div class="component" id="toast-example">
+    <h2>12. Всплывающее уведомление (Toast)</h2>
+    <button id="show-toast">Показать уведомление</button>
+  </div>
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- 16. Выпадающее меню -->
+  <div class="component" id="dropdown-example">
+    <h2>16. Выпадающее меню</h2>
+    <div class="dropdown">
+      <button class="dropdown-toggle" id="dropdown-toggle">Выберите пункт</button>
+      <div class="dropdown-menu" id="dropdown-menu">
+        <div class="dropdown-item" data-value="1">Пункт 1</div>
+        <div class="dropdown-item" data-value="2">Пункт 2</div>
+        <div class="dropdown-item" data-value="3">Пункт 3</div>
+      </div>
+    </div>
+    <div id="dropdown-selected" style="margin-top:10px;">
+      Вы выбрали: ничего
+    </div>
+  </div>
+
+  <!-- 17. Оценка (звёздочки) -->
+  <div class="component" id="rating-example">
+    <h2>17. Оценка (звёздочки)</h2>
+    <div class="rating" id="rating">
+      <input type="radio" id="star5" name="rating" value="5">
+      <label for="star5">&#9733;</label>
+
+      <input type="radio" id="star4" name="rating" value="4">
+      <label for="star4">&#9733;</label>
+
+      <input type="radio" id="star3" name="rating" value="3">
+      <label for="star3">&#9733;</label>
+
+      <input type="radio" id="star2" name="rating" value="2">
+      <label for="star2">&#9733;</label>
+
+      <input type="radio" id="star1" name="rating" value="1">
+      <label for="star1">&#9733;</label>
+    </div>
+    <span class="rating-value" id="rating-value">Оценка: 0</span>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
